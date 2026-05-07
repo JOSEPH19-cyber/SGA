@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "username": "appariteur",
+        "email": "appariteur@example.com",
+        "password_hash": "$2y$10$pfbXCOowqJTU4xrZxsnatuExVn67hNesLcX4I4I3CVfSrC65chaPm"
+    }
+]

@@ -1,0 +1,310 @@
+[
+    {
+        "id": "L1-C1",
+        "intitule": "Langage C",
+        "volume_horaire": 8,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C1",
+        "intitule": "Langage Python",
+        "volume_horaire": 0,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C3",
+        "intitule": "Mathématiques pour Informaticien",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C4",
+        "intitule": "Valeurs, principes et symbole de la RDC",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C5",
+        "intitule": "Algorithme 1",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C6",
+        "intitule": "Introduction à la Recherche",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C7",
+        "intitule": "Logique mathématique",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C8",
+        "intitule": "Français",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C9",
+        "intitule": "Anglais 1",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L1-C10",
+        "intitule": "Informatique et bureautique",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L1"
+    },
+    {
+        "id": "L2-C1",
+        "intitule": "Base de données",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C2",
+        "intitule": "Langage SQL",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C3",
+        "intitule": "Programmation objet (JAVA)",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C4",
+        "intitule": "Méthodes Merise",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C5",
+        "intitule": "Système d'exploitation",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C6",
+        "intitule": "Algorithme et méthodes de programmation",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C7",
+        "intitule": "Comptabilité des Sociétés",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C8",
+        "intitule": "Géométrie pour Ingénieur",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C9",
+        "intitule": "Statistique",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L2-C10",
+        "intitule": "Circuits Logiques",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L2"
+    },
+    {
+        "id": "L3-C1",
+        "intitule": "Introduction à l'IA",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C2",
+        "intitule": "Anglais Techniques 3",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C3",
+        "intitule": "Technique de BD (Oracle)",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C4",
+        "intitule": "Méthodes de Recherche",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C5",
+        "intitule": "Gestion des RH",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C6",
+        "intitule": "Modélisation Objet (UML)",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C7",
+        "intitule": "Sécurité Informatique",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C8",
+        "intitule": "Commerce Electronique",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C9",
+        "intitule": "Maintenance des Ordinateurs",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L3-C10",
+        "intitule": "Algorithme Avancé",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L3"
+    },
+    {
+        "id": "L4-C1",
+        "intitule": "Machine Learning (Classification)",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "L4-C2",
+        "intitule": "Machine Learning (Régression)",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "L4-C3",
+        "intitule": "Conduite de projets",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "L4-C4",
+        "intitule": "Génie logiciel",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "L4-C5",
+        "intitule": "Recherche Opérationnelle",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "L4-C6",
+        "intitule": "Programmation mobile",
+        "volume_horaire": 4,
+        "type": "tronc_commun",
+        "promotion": "L4"
+    },
+    {
+        "id": "OPT-RES-L4",
+        "intitule": "Administration système et réseaux",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-RES-L4",
+        "promotion": "L4"
+    },
+    {
+        "id": "OPT-IL-L4",
+        "intitule": "Administration des BD",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-IL-L4",
+        "promotion": "L4"
+    },
+    {
+        "id": "OPT-DS-L4",
+        "intitule": "Ethique et Régulation en DS",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-DS-L4",
+        "promotion": "L4"
+    },
+    {
+        "id": "OPT-RES-L3",
+        "intitule": "Réseaux avancés",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-RES-L3",
+        "promotion": "L3"
+    },
+    {
+        "id": "OPT-IL-L3",
+        "intitule": "Développement Agile",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-IL-L3",
+        "promotion": "L3"
+    },
+    {
+        "id": "OPT-ROB-L3",
+        "intitule": "Introduction à la Robotique",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-ROB-L3",
+        "promotion": "L3"
+    },
+    {
+        "id": "OPT-DS-L3",
+        "intitule": "Data Mining",
+        "volume_horaire": 4,
+        "type": "option",
+        "option_id": "OPT-DS-L3",
+        "promotion": "L3"
+    }
+]

@@ -1,0 +1,32 @@
+=== RAPPORT D'OCCUPATION ===
+
+AUD-L1 - Auditoire L1
+  Occupés: 10
+  Libres: 0
+  Taux: 100%
+
+AUD-L2 - Auditoire L2
+  Occupés: 10
+  Libres: 0
+  Taux: 100%
+
+AUD-L3 - Auditoire L3
+  Occupés: 9
+  Libres: 1
+  Taux: 90%
+
+AUD-L4 - Auditoire L4
+  Occupés: 8
+  Libres: 2
+  Taux: 80%
+
+SALLE-MACH - Salle machines
+  Occupés: 2
+  Libres: 8
+  Taux: 20%
+
+SALLE-MGT - Salle management
+  Occupés: 2
+  Libres: 8
+  Taux: 20%
+

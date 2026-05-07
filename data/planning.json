@@ -1,0 +1,330 @@
+[
+    {
+        "creneau": "Jeudi 08:00-12:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C4",
+        "cours_intitule": "Valeurs, principes et symbole de la RDC",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Jeudi 08:00-12:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C6",
+        "cours_intitule": "Algorithme et méthodes de programmation",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Jeudi 08:00-12:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C2",
+        "cours_intitule": "Anglais Techniques 3",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Jeudi 08:00-12:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C5",
+        "cours_intitule": "Recherche Opérationnelle",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Jeudi 13:00-17:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C1",
+        "cours_intitule": "Langage C",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Jeudi 13:00-17:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C9",
+        "cours_intitule": "Statistique",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Jeudi 13:00-17:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C3",
+        "cours_intitule": "Technique de BD (Oracle)",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Jeudi 13:00-17:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C2",
+        "cours_intitule": "Machine Learning (Régression)",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Lundi 08:00-12:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C5",
+        "cours_intitule": "Algorithme 1",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Lundi 08:00-12:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C1",
+        "cours_intitule": "Base de données",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Lundi 08:00-12:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C4",
+        "cours_intitule": "Méthodes de Recherche",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Lundi 13:00-17:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C3",
+        "cours_intitule": "Mathématiques pour Informaticien",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Lundi 13:00-17:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C10",
+        "cours_intitule": "Circuits Logiques",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Lundi 13:00-17:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C6",
+        "cours_intitule": "Modélisation Objet (UML)",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Lundi 13:00-17:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C4",
+        "cours_intitule": "Génie logiciel",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Mardi 08:00-12:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C7",
+        "cours_intitule": "Logique mathématique",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Mardi 08:00-12:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C3",
+        "cours_intitule": "Programmation objet (JAVA)",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Mardi 08:00-12:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C8",
+        "cours_intitule": "Commerce Electronique",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Mardi 08:00-12:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C3",
+        "cours_intitule": "Conduite de projets",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Mardi 13:00-17:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C8",
+        "cours_intitule": "Français",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Mardi 13:00-17:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C7",
+        "cours_intitule": "Comptabilité des Sociétés",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Mardi 13:00-17:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C1",
+        "cours_intitule": "Introduction à l'IA",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Mardi 13:00-17:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C1",
+        "cours_intitule": "Machine Learning (Classification)",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Mercredi 08:00-12:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C10",
+        "cours_intitule": "Informatique et bureautique",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Mercredi 08:00-12:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C8",
+        "cours_intitule": "Géométrie pour Ingénieur",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Mercredi 08:00-12:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C7",
+        "cours_intitule": "Sécurité Informatique",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Mercredi 08:00-12:00",
+        "salle": "AUD-L4",
+        "cours_id": "L4-C6",
+        "cours_intitule": "Programmation mobile",
+        "groupe": "L4",
+        "effectif": 90
+    },
+    {
+        "creneau": "Mercredi 13:00-17:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C6",
+        "cours_intitule": "Introduction à la Recherche",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Mercredi 13:00-17:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C5",
+        "cours_intitule": "Système d'exploitation",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Mercredi 13:00-17:00",
+        "salle": "AUD-L3",
+        "cours_id": "L3-C5",
+        "cours_intitule": "Gestion des RH",
+        "groupe": "L3",
+        "effectif": 100
+    },
+    {
+        "creneau": "Vendredi 08:00-12:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C9",
+        "cours_intitule": "Anglais 1",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Vendredi 08:00-12:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C2",
+        "cours_intitule": "Langage SQL",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Vendredi 08:00-12:00",
+        "salle": "SALLE-MACH",
+        "cours_id": "OPT-RES-L4",
+        "cours_intitule": "Administration système et réseaux",
+        "groupe": "Réseaux L4",
+        "effectif": 30
+    },
+    {
+        "creneau": "Vendredi 08:00-12:00",
+        "salle": "SALLE-MGT",
+        "cours_id": "OPT-ROB-L3",
+        "cours_intitule": "Introduction à la Robotique",
+        "groupe": "Robotique L3",
+        "effectif": 25
+    },
+    {
+        "creneau": "Vendredi 08:00-12:00",
+        "salle": "AUD-L4",
+        "cours_id": "OPT-DS-L3",
+        "cours_intitule": "Data Mining",
+        "groupe": "Data Science L3",
+        "effectif": 25
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "AUD-L1",
+        "cours_id": "L1-C1",
+        "cours_intitule": "Langage C",
+        "groupe": "L1",
+        "effectif": 120
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "AUD-L2",
+        "cours_id": "L2-C4",
+        "cours_intitule": "Méthodes Merise",
+        "groupe": "L2",
+        "effectif": 110
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "SALLE-MACH",
+        "cours_id": "OPT-IL-L4",
+        "cours_intitule": "Administration des BD",
+        "groupe": "Ingénierie Logicielle L4",
+        "effectif": 30
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "SALLE-MGT",
+        "cours_id": "OPT-DS-L4",
+        "cours_intitule": "Ethique et Régulation en DS",
+        "groupe": "Data Science L4",
+        "effectif": 30
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "AUD-L4",
+        "cours_id": "OPT-RES-L3",
+        "cours_intitule": "Réseaux avancés",
+        "groupe": "Réseaux L3",
+        "effectif": 25
+    },
+    {
+        "creneau": "Vendredi 13:00-17:00",
+        "salle": "AUD-L3",
+        "cours_id": "OPT-IL-L3",
+        "cours_intitule": "Développement Agile",
+        "groupe": "Ingénierie Logicielle L3",
+        "effectif": 25
+    }
+]

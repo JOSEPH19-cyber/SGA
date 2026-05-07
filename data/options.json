@@ -1,0 +1,44 @@
+[
+    {
+        "id": "OPT-RES-L3",
+        "libelle": "Réseaux L3",
+        "promotion_parente": "L3",
+        "effectif": 25
+    },
+    {
+        "id": "OPT-IL-L3",
+        "libelle": "Ingénierie Logicielle L3",
+        "promotion_parente": "L3",
+        "effectif": 25
+    },
+    {
+        "id": "OPT-ROB-L3",
+        "libelle": "Robotique L3",
+        "promotion_parente": "L3",
+        "effectif": 25
+    },
+    {
+        "id": "OPT-DS-L3",
+        "libelle": "Data Science L3",
+        "promotion_parente": "L3",
+        "effectif": 25
+    },
+    {
+        "id": "OPT-RES-L4",
+        "libelle": "Réseaux L4",
+        "promotion_parente": "L4",
+        "effectif": 30
+    },
+    {
+        "id": "OPT-IL-L4",
+        "libelle": "Ingénierie Logicielle L4",
+        "promotion_parente": "L4",
+        "effectif": 30
+    },
+    {
+        "id": "OPT-DS-L4",
+        "libelle": "Data Science L4",
+        "promotion_parente": "L4",
+        "effectif": 30
+    }
+]
